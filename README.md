@@ -45,30 +45,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-### [Task Management API](https://github.com/HRNavaei/Task-Management-API)
-> Production-grade task management backend with modern architecture
-
-Built with **NestJS · PostgreSQL · Redis · GraphQL · Docker**
-
-- Full REST + GraphQL API with role-based authentication
-- Redis caching for performance-critical routes
-- Fully containerized with Docker Compose
-
----
-
-### [NextShow](https://github.com/HRNavaei/NextShow)
-> Cinema booking system REST API
-
-Built with **Node.js · Express · MongoDB**
-
-- Room & movie management with admin CRUD
-- Seat availability tracking and booking persistence
-- Clean RESTful design with structured endpoints
-
----
-
 ## 🏆 Highlights
 
 | | |
